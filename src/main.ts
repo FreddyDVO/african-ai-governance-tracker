@@ -260,7 +260,6 @@ function render(origin: string) {
     h(
       'header',
       { class: 'top' },
-      h('p', { class: 'eyebrow' }, 'Research project | Frederick R. Coleman'),
       h('h1', {}, 'African AI Governance Tracker'),
       h(
         'p',
