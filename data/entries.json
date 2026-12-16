@@ -1,0 +1,997 @@
+[
+  {
+    "id": "gh-data-protection-act-2012",
+    "country": "GH",
+    "kind": "law",
+    "title": "Data Protection Act, 2012 (Act 843)",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "in_force",
+    "date": "2012-05-18",
+    "dateLabel": "Enacted",
+    "issuer": "Parliament of Ghana",
+    "regulator": "gh-data-protection-commission",
+    "summary": "Ghana's general data protection law. Sets processing principles, data subject rights, and registration of data controllers with the Data Protection Commission.",
+    "financeRelevance": "Banks, insurers, payment providers and fintechs are data controllers under the Act and must register with the Commission. It also gives individuals rights over decisions taken by automated means, which reaches credit scoring and fraud models.",
+    "sources": [
+      {
+        "label": "Act 843 full text (GhaLII)",
+        "url": "https://ghalii.org/akn/gh/act/2012/843/eng@2012-05-18",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "gh-data-protection-bill",
+    "country": "GH",
+    "kind": "bill",
+    "title": "Data Protection Bill (replacement for Act 843)",
+    "topics": [
+      "data_protection",
+      "ai"
+    ],
+    "status": "under_development",
+    "date": "2026-03-02",
+    "dateLabel": "Announced",
+    "issuer": "Ministry of Communication, Digital Technology and Innovations",
+    "regulator": "gh-data-protection-commission",
+    "summary": "A new data protection bill to replace Act 843. The Minister said it will cover AI systems, automated decision-making and cross-border data transfers.",
+    "financeRelevance": "If passed, rules on automated decision-making and cross-border transfers would apply to credit, fraud and customer analytics run by financial institutions, including models hosted outside Ghana.",
+    "sources": [
+      {
+        "label": "Ghana News Agency, 2 Mar 2026",
+        "url": "https://gna.org.gh/2026/03/govt-to-introduce-new-data-protection-bill-to-regulate-ai-cross-border-data-flows/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "No bill text located on an official site yet. Status rests on the Minister's public announcement."
+  },
+  {
+    "id": "gh-national-ai-strategy",
+    "country": "GH",
+    "kind": "strategy",
+    "title": "National Artificial Intelligence Strategy",
+    "topics": [
+      "ai"
+    ],
+    "status": "adopted",
+    "date": "2026-04-24",
+    "dateLabel": "Launched",
+    "issuer": "Government of Ghana (launched by President Mahama)",
+    "summary": "Ghana's national AI strategy. Names the Data Protection Commission, the National Information Technology Agency and the Cyber Security Authority as implementing institutions.",
+    "financeRelevance": "Non-binding. Sets the policy direction that sector regulators, including the Bank of Ghana, are expected to follow.",
+    "sources": [
+      {
+        "label": "Ministry of Communication launch notice",
+        "url": "https://moc.gov.gh/2026/04/24/ghana-launches-national-ai-strategy-to-drive-digital-transformation-and-economic-growth/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "gh-emerging-technologies-bill",
+    "country": "GH",
+    "kind": "bill",
+    "title": "Emerging Technologies Bill",
+    "topics": [
+      "ai"
+    ],
+    "status": "under_development",
+    "date": "2026-03-02",
+    "dateLabel": "Announced",
+    "issuer": "Ministry of Communication, Digital Technology and Innovations",
+    "summary": "A proposed law to oversee AI systems, advanced analytics and digital assets, announced alongside the new Data Protection Bill.",
+    "financeRelevance": "Would be the first Ghanaian statute aimed at AI directly. Its digital asset scope also overlaps with Bank of Ghana and SEC Ghana mandates.",
+    "sources": [
+      {
+        "label": "Ghana News Agency, 2 Mar 2026",
+        "url": "https://gna.org.gh/2026/03/govt-to-introduce-new-data-protection-bill-to-regulate-ai-cross-border-data-flows/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "No bill text located on an official site yet."
+  },
+  {
+    "id": "gh-cybersecurity-act-2020",
+    "country": "GH",
+    "kind": "law",
+    "title": "Cybersecurity Act, 2020 (Act 1038)",
+    "topics": [
+      "cybersecurity"
+    ],
+    "status": "in_force",
+    "date": "2020",
+    "dateLabel": "Enacted",
+    "issuer": "Parliament of Ghana",
+    "regulator": "gh-cyber-security-authority",
+    "summary": "Creates the Cyber Security Authority, regulates cybersecurity service providers, and sets duties for owners of critical information infrastructure.",
+    "financeRelevance": "Banking and finance systems can be designated critical information infrastructure, which brings registration, audit and incident reporting duties.",
+    "sources": [
+      {
+        "label": "Act 1038 (Parliament of Ghana repository)",
+        "url": "https://ir.parliament.gh/handle/123456789/1800",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "gh-cybersecurity-amendment-bill-2025",
+    "country": "GH",
+    "kind": "bill",
+    "title": "Cybersecurity (Amendment) Bill, 2025",
+    "topics": [
+      "cybersecurity"
+    ],
+    "status": "draft",
+    "date": "2025-10-15",
+    "dateLabel": "Draft dated",
+    "issuer": "Cyber Security Authority",
+    "regulator": "gh-cyber-security-authority",
+    "summary": "Draft amendment to Act 1038 published by the Cyber Security Authority for public comment.",
+    "financeRelevance": "Would change the duties that apply to financial institutions designated as critical information infrastructure.",
+    "sources": [
+      {
+        "label": "Draft bill (CSA)",
+        "url": "https://www.csa.gov.gh/resources/Cybersecurity%20(Amendment)%20Draft%20Bill%202025%20final%2015102025.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "gh-bog-cisd-2026",
+    "country": "GH",
+    "kind": "regulation",
+    "title": "Bank of Ghana Cyber and Information Security Directive, 2026",
+    "topics": [
+      "cybersecurity",
+      "ai",
+      "financial_regulation"
+    ],
+    "status": "adopted",
+    "date": "2026-03",
+    "dateLabel": "Launched",
+    "issuer": "Bank of Ghana",
+    "regulator": "gh-bank-of-ghana",
+    "summary": "Replaces the 2018 directive. Requires board-level cyber expertise, keeps sensitive financial and personal data in Ghana, and extends coverage to savings and loans companies, microfinance institutions and fintechs.",
+    "financeRelevance": "Includes governance rules for AI and machine learning used in fraud detection, credit scoring and customer service. This is the first binding Bank of Ghana text that names AI.",
+    "sources": [
+      {
+        "label": "News Ghana, Mar 2026",
+        "url": "https://www.newsghana.com.gh/bank-of-ghana-launches-final-cisd-2026-mandates-board-cyber-expertise-and-data-localisation/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Official text not yet located on bog.gov.gh. Effective date not confirmed."
+  },
+  {
+    "id": "gh-bog-ai-directive",
+    "country": "GH",
+    "kind": "regulation",
+    "title": "Bank of Ghana directive on AI in the financial sector",
+    "topics": [
+      "ai",
+      "financial_regulation"
+    ],
+    "status": "under_development",
+    "date": "2026-10-10",
+    "dateLabel": "Announced",
+    "issuer": "Bank of Ghana",
+    "regulator": "gh-bank-of-ghana",
+    "summary": "The Governor announced a directive on AI use by regulated institutions, aimed at governance across the AI lifecycle.",
+    "financeRelevance": "Named risk areas: data quality, model risk, cybersecurity and consumer protection.",
+    "sources": [
+      {
+        "label": "Ghana News Agency, Oct 2026",
+        "url": "https://gna.org.gh/2026/10/bog-develops-ai-rules-for-financial-sector/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "No draft published yet."
+  },
+  {
+    "id": "gh-data-protection-commission",
+    "country": "GH",
+    "kind": "regulator",
+    "title": "Data Protection Commission",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "active",
+    "issuer": "Established under Act 843",
+    "summary": "Supervises compliance with the Data Protection Act and keeps the register of data controllers.",
+    "financeRelevance": "Registration and enforcement authority for all financial institutions processing personal data.",
+    "sources": [
+      {
+        "label": "dataprotection.org.gh",
+        "url": "https://dataprotection.org.gh/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "gh-bank-of-ghana",
+    "country": "GH",
+    "kind": "regulator",
+    "title": "Bank of Ghana",
+    "topics": [
+      "financial_regulation",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "active",
+    "issuer": "Central bank",
+    "summary": "Licenses and supervises banks, specialised deposit-taking institutions, and payment service providers.",
+    "financeRelevance": "Issuer of the 2026 cyber directive and the planned AI directive.",
+    "sources": [
+      {
+        "label": "bog.gov.gh",
+        "url": "https://www.bog.gov.gh/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "gh-cyber-security-authority",
+    "country": "GH",
+    "kind": "regulator",
+    "title": "Cyber Security Authority",
+    "topics": [
+      "cybersecurity"
+    ],
+    "status": "active",
+    "issuer": "Established under Act 1038",
+    "summary": "Regulates cybersecurity activities and critical information infrastructure.",
+    "financeRelevance": "Oversees financial systems designated as critical information infrastructure.",
+    "sources": [
+      {
+        "label": "csa.gov.gh",
+        "url": "https://www.csa.gov.gh/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ke-data-protection-act-2019",
+    "country": "KE",
+    "kind": "law",
+    "title": "Data Protection Act, 2019 (No. 24 of 2019)",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "in_force",
+    "date": "2019-11",
+    "dateLabel": "Enacted",
+    "issuer": "Parliament of Kenya",
+    "regulator": "ke-odpc",
+    "summary": "Kenya's general data protection law. Creates the Office of the Data Protection Commissioner and sets processing principles, data subject rights and cross-border transfer rules.",
+    "financeRelevance": "Includes a right not to be subject to decisions based solely on automated processing, which applies to automated credit and lending decisions.",
+    "sources": [
+      {
+        "label": "Act text (Kenya Law)",
+        "url": "https://new.kenyalaw.org/akn/ke/act/2019/24",
+        "kind": "primary"
+      },
+      {
+        "label": "Act text (ODPC)",
+        "url": "https://www.odpc.go.ke/wp-content/uploads/2024/02/TheDataProtectionAct__No24of2019.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ke-data-protection-general-regulations-2021",
+    "country": "KE",
+    "kind": "regulation",
+    "title": "Data Protection (General) Regulations, 2021",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "in_force",
+    "date": "2021",
+    "dateLabel": "Made",
+    "issuer": "Cabinet Secretary for ICT",
+    "regulator": "ke-odpc",
+    "summary": "Detailed rules under the Data Protection Act on data subject requests, data protection impact assessments and breach notification.",
+    "financeRelevance": "Sets the procedure for impact assessments that high-risk processing, such as profiling for credit, requires.",
+    "sources": [
+      {
+        "label": "Regulations (ODPC)",
+        "url": "https://www.odpc.go.ke/wp-content/uploads/2024/03/THE-DATA-PROTECTION-GENERAL-REGULATIONS-2021-1.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ke-ai-strategy-2025-2030",
+    "country": "KE",
+    "kind": "strategy",
+    "title": "Kenya Artificial Intelligence Strategy 2025-2030",
+    "topics": [
+      "ai"
+    ],
+    "status": "adopted",
+    "date": "2025-03-27",
+    "dateLabel": "Launched",
+    "issuer": "Ministry of Information, Communications and the Digital Economy",
+    "summary": "National AI strategy with three pillars, one of which is data and AI governance. An implementation roadmap followed in January 2026.",
+    "financeRelevance": "Non-binding. Sets the direction for sector guidance such as the Central Bank's draft AI guidance note.",
+    "sources": [
+      {
+        "label": "Ministry launch notice",
+        "url": "https://ict.go.ke/kenyas-artificial-intelligence-ai-strategy-2025-2030-launched-kicc-nairobi",
+        "kind": "primary"
+      },
+      {
+        "label": "Implementation roadmap (Council of Governors)",
+        "url": "https://maarifa.cog.go.ke/sites/default/files/2026-01/Kenya%20National%20AI%20Strategy%202025-2030%20Implementation%20Roadmap_1.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ke-ai-bill-2026",
+    "country": "KE",
+    "kind": "bill",
+    "title": "Artificial Intelligence Bill, 2026 (Senate Bills No. 4 of 2026)",
+    "topics": [
+      "ai"
+    ],
+    "status": "stalled",
+    "date": "2026-10",
+    "dateLabel": "Committee rejected",
+    "issuer": "Senate of Kenya (sponsor: Sen. Karen Nyamu)",
+    "summary": "Would create an Office of the Artificial Intelligence Commissioner, risk classification, impact assessments, sandboxes and penalties. Read a first time on 2 April 2026. The Senate ICT committee rejected it in October 2026 as too heavy for the sector.",
+    "financeRelevance": "Listed finance among critical sectors whose AI systems would be high risk, with explainability, documentation and human intervention duties.",
+    "sources": [
+      {
+        "label": "Parliament bill digest",
+        "url": "https://www.parliament.go.ke/sites/default/files/2026-04/Bill%20Digest%20-%20The%20Artificial%20Intelligence%20Bill%2C%20No.4%20of%202026.pdf",
+        "kind": "primary"
+      },
+      {
+        "label": "Techweez, 16 Oct 2026 (committee outcome)",
+        "url": "https://techweez.com/2026/10/16/kenya-ai-bill-2026-rejected/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Committee outcome confirmed from press reporting only. A plenary vote has not been confirmed."
+  },
+  {
+    "id": "ke-cbk-ai-guidance-note",
+    "country": "KE",
+    "kind": "guidance",
+    "title": "Draft Guidance Note on Artificial Intelligence in the Banking Sector",
+    "topics": [
+      "ai",
+      "financial_regulation"
+    ],
+    "status": "consultation_closed",
+    "date": "2026-11-07",
+    "dateLabel": "Consultation closed",
+    "issuer": "Central Bank of Kenya",
+    "regulator": "ke-central-bank",
+    "summary": "Draft supervisory guidance on how banks govern AI. Consultation ran from 10 September to 7 November 2026. Not yet final.",
+    "financeRelevance": "The first Kenyan banking text aimed at AI directly. Follows the Central Bank's caution against using AI alone to approve or reject loans.",
+    "sources": [
+      {
+        "label": "Digital Policy Alert tracker entry",
+        "url": "https://digitalpolicyalert.org/change/21468-guidance-note-on-artificial-intelligence-in-the-banking-sector",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Draft text not yet located on centralbank.go.ke."
+  },
+  {
+    "id": "ke-cbk-ai-survey",
+    "country": "KE",
+    "kind": "report",
+    "title": "Survey on Artificial Intelligence in the Banking Sector",
+    "topics": [
+      "ai",
+      "financial_regulation"
+    ],
+    "status": "published",
+    "date": "2025",
+    "dateLabel": "Published",
+    "issuer": "Central Bank of Kenya",
+    "regulator": "ke-central-bank",
+    "summary": "Central Bank survey of how Kenyan banks use AI and the risks they report. Groundwork for the draft guidance note.",
+    "financeRelevance": "Evidence base for the Central Bank's approach to AI supervision.",
+    "sources": [
+      {
+        "label": "Survey report (CBK)",
+        "url": "https://www.centralbank.go.ke/uploads/banking_sector_reports/595566510_Survey%20on%20Artificial%20Intelligence%20in%20the%20Banking%20Sector.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ke-computer-misuse-cybercrimes-act",
+    "country": "KE",
+    "kind": "law",
+    "title": "Computer Misuse and Cybercrimes Act, 2018 (amended 2025)",
+    "topics": [
+      "cybersecurity"
+    ],
+    "status": "in_force",
+    "date": "2025-10",
+    "dateLabel": "Amended",
+    "issuer": "Parliament of Kenya",
+    "summary": "Kenya's cybercrime law. Amendments signed in October 2025 widened offences and investigation powers. The High Court suspended parts of the amendment soon after.",
+    "financeRelevance": "Covers computer fraud, unauthorised access and identity theft affecting financial services, and duties on service providers to assist investigations.",
+    "sources": [
+      {
+        "label": "Act text before 2025 amendment (Kenya Law)",
+        "url": "https://new.kenyalaw.org/akn/ke/act/2018/5/eng@2022-12-31",
+        "kind": "primary"
+      },
+      {
+        "label": "TechCabal, Oct 2025 (court suspension)",
+        "url": "https://techcabal.com/2025/10/23/court-suspends-parts-of-kenyas-new-cyber-law/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Check the litigation status of the 2025 amendments before relying on them."
+  },
+  {
+    "id": "ke-odpc",
+    "country": "KE",
+    "kind": "regulator",
+    "title": "Office of the Data Protection Commissioner",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "active",
+    "issuer": "Established under the Data Protection Act, 2019",
+    "summary": "Registers data controllers and processors, handles complaints and enforces the Data Protection Act.",
+    "financeRelevance": "Has fined lenders, including digital lenders, for data protection breaches.",
+    "sources": [
+      {
+        "label": "odpc.go.ke",
+        "url": "https://www.odpc.go.ke/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ke-central-bank",
+    "country": "KE",
+    "kind": "regulator",
+    "title": "Central Bank of Kenya",
+    "topics": [
+      "financial_regulation",
+      "ai",
+      "cybersecurity"
+    ],
+    "status": "active",
+    "issuer": "Central bank",
+    "summary": "Licenses and supervises banks, microfinance banks, payment service providers and digital credit providers.",
+    "financeRelevance": "Issuer of the draft AI guidance note and the banking cybersecurity guidance.",
+    "sources": [
+      {
+        "label": "centralbank.go.ke",
+        "url": "https://www.centralbank.go.ke/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ng-data-protection-act-2023",
+    "country": "NG",
+    "kind": "law",
+    "title": "Nigeria Data Protection Act, 2023",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "in_force",
+    "date": "2023-06",
+    "dateLabel": "Signed",
+    "issuer": "National Assembly of Nigeria",
+    "regulator": "ng-ndpc",
+    "summary": "Nigeria's general data protection law. Creates the Nigeria Data Protection Commission and replaces the 2019 NDPR as the main framework.",
+    "financeRelevance": "Gives individuals rights over automated decision-making, and designates data controllers of major importance, a category that includes large financial institutions.",
+    "sources": [
+      {
+        "label": "NDPC",
+        "url": "https://ndpc.gov.ng/",
+        "kind": "primary"
+      },
+      {
+        "label": "Act text (KPMG copy)",
+        "url": "https://assets.kpmg.com/content/dam/kpmg/ng/pdf/nigeria-data-protection-act2023.pdf",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Official gazette copy not located on ndpc.gov.ng; text linked from a professional firm copy."
+  },
+  {
+    "id": "ng-gaid-2025",
+    "country": "NG",
+    "kind": "regulation",
+    "title": "NDPA General Application and Implementation Directive (GAID), 2025",
+    "topics": [
+      "data_protection",
+      "ai"
+    ],
+    "status": "in_force",
+    "date": "2025-09-19",
+    "dateLabel": "Effective",
+    "issuer": "Nigeria Data Protection Commission",
+    "regulator": "ng-ndpc",
+    "summary": "Implementing directive for the Data Protection Act. Issued 20 March 2025 and effective 19 September 2025. Sets audit filing, impact assessment and data protection officer rules.",
+    "financeRelevance": "Addresses processing with emerging technologies, including AI, and requires impact assessments for high-risk processing that covers credit scoring and fraud models.",
+    "sources": [
+      {
+        "label": "GAID 2025 (NDPC)",
+        "url": "https://ndpc.gov.ng/wp-content/uploads/2025/07/NDP-ACT-GAID-2025-MARCH-20TH.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ng-national-ai-strategy",
+    "country": "NG",
+    "kind": "strategy",
+    "title": "National Artificial Intelligence Strategy",
+    "topics": [
+      "ai"
+    ],
+    "status": "adopted",
+    "date": "2025-09-19",
+    "dateLabel": "Final version",
+    "issuer": "Federal Ministry of Communications, Innovation and Digital Economy (NITDA / NCAIR)",
+    "regulator": "ng-nitda",
+    "summary": "Nigeria's national AI strategy, finalised in September 2025 after a 2024 draft. Non-binding.",
+    "financeRelevance": "Sets ethics and governance expectations that sector regulators, including the CBN, are expected to reflect.",
+    "sources": [
+      {
+        "label": "Strategy (NCAIR)",
+        "url": "https://ncair.nitda.gov.ng/wp-content/uploads/2025/09/National-Artificial-Intelligence-Strategy-19092025.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ng-digital-economy-e-governance-bill",
+    "country": "NG",
+    "kind": "bill",
+    "title": "National Digital Economy and E-Governance Bill",
+    "topics": [
+      "ai",
+      "data_protection"
+    ],
+    "status": "bill_pending",
+    "date": "2026-07",
+    "dateLabel": "Last reported stage",
+    "issuer": "National Assembly of Nigeria",
+    "regulator": "ng-nitda",
+    "summary": "Broad digital economy bill that would set a framework for AI systems by risk category and give NITDA wide regulatory powers. In July 2026 it was reported at third reading, with assent expected within weeks.",
+    "financeRelevance": "Would be Nigeria's first statute with AI-specific obligations, applying across sectors including finance.",
+    "sources": [
+      {
+        "label": "ThisDay, 9 Jul 2026",
+        "url": "https://www.thisdaylive.com/2026/07/09/national-digital-economy-and-e-governance-act-2026-ready-in-weeks/",
+        "kind": "secondary"
+      },
+      {
+        "label": "TechCabal, Nov 2025 (NITDA powers)",
+        "url": "https://techcabal.com/2025/11/11/nigerias-digital-economy-bill-hands-sweeping-powers-to-nitda/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Presidential assent has been announced as imminent several times since November 2025 and was not confirmed as of the last check."
+  },
+  {
+    "id": "ng-ai-regulator-bills",
+    "country": "NG",
+    "kind": "bill",
+    "title": "Private member AI bills (SB 731, HB 1810, HB 2567)",
+    "topics": [
+      "ai"
+    ],
+    "status": "bill_pending",
+    "date": "2025-10",
+    "dateLabel": "Latest introduced",
+    "issuer": "National Assembly of Nigeria",
+    "summary": "Three bills to set up an AI regulator or commission: the National AI Commission (Establishment) Bill 2025 (Senate), the National AI Regulatory Authority Bill (House, 2024) and the Nigerian AI Bill 2025 (House).",
+    "financeRelevance": "None has advanced past early stages. Listed so readers can tell them apart from the government-backed digital economy bill.",
+    "sources": [
+      {
+        "label": "Digital Policy Alert, Nigeria AI governance report",
+        "url": "https://digitalpolicyalert.org/report/nigeria-ai-governance-approach",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Bill texts not yet located on nass.gov.ng. Stages taken from a third-party tracker."
+  },
+  {
+    "id": "ng-cbn-cybersecurity-framework-2024",
+    "country": "NG",
+    "kind": "regulation",
+    "title": "CBN Risk-Based Cybersecurity Framework and Guidelines for Deposit Money Banks and Payment Service Banks, 2024",
+    "topics": [
+      "cybersecurity",
+      "financial_regulation"
+    ],
+    "status": "in_force",
+    "date": "2024",
+    "dateLabel": "Issued",
+    "issuer": "Central Bank of Nigeria",
+    "regulator": "ng-cbn",
+    "summary": "Replaces the 2018 framework. Sets minimum cybersecurity controls, governance, and incident reporting for banks.",
+    "financeRelevance": "Binding baseline for security of systems that host AI models and customer data in banks.",
+    "sources": [
+      {
+        "label": "Framework (CBN)",
+        "url": "https://cbn.gov.ng/Out/2024/BSD/CBN%20Risk-Based%20Cybersecurity%20Framework%20for%20DMBs%20and%20PSBs_2024.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ng-cbn-automated-aml-standards",
+    "country": "NG",
+    "kind": "regulation",
+    "title": "CBN Baseline Standards for Automated Anti-Money Laundering Solutions",
+    "topics": [
+      "ai",
+      "financial_regulation"
+    ],
+    "status": "adopted",
+    "date": "2025",
+    "dateLabel": "Adopted",
+    "issuer": "Central Bank of Nigeria",
+    "regulator": "ng-cbn",
+    "summary": "Requires regulated institutions to move to automated AML monitoring, with a multi-year compliance deadline.",
+    "financeRelevance": "Pushes banks toward machine learning for transaction monitoring and sanctions screening, with model governance expectations.",
+    "sources": [
+      {
+        "label": "Digital Policy Alert, Nigeria AI governance report",
+        "url": "https://digitalpolicyalert.org/report/nigeria-ai-governance-approach",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Circular not yet located on cbn.gov.ng. Compliance deadline reported as 2028; confirm against the circular."
+  },
+  {
+    "id": "ng-cybercrimes-amendment-2024",
+    "country": "NG",
+    "kind": "law",
+    "title": "Cybercrimes (Prohibition, Prevention, etc.) (Amendment) Act, 2024",
+    "topics": [
+      "cybersecurity",
+      "financial_regulation"
+    ],
+    "status": "in_force",
+    "date": "2024",
+    "dateLabel": "Enacted",
+    "issuer": "National Assembly of Nigeria",
+    "summary": "Amends the 2015 Cybercrimes Act, including the cybersecurity levy on electronic transactions and reporting duties.",
+    "financeRelevance": "Banks collect the cybersecurity levy and carry reporting duties for cyber incidents.",
+    "sources": [
+      {
+        "label": "Act text (PLAC)",
+        "url": "https://placng.org/i/documents/cybercrimes-prohibition-prevention-etc-amendment-act-2024/",
+        "kind": "secondary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Text linked from PLAC, a civil society legislative repository. Official gazette copy not yet located."
+  },
+  {
+    "id": "ng-ndpc",
+    "country": "NG",
+    "kind": "regulator",
+    "title": "Nigeria Data Protection Commission (NDPC)",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "active",
+    "issuer": "Established under the NDPA 2023",
+    "summary": "Enforces the Data Protection Act and the GAID, registers data controllers of major importance, and receives compliance audit returns.",
+    "financeRelevance": "Primary data protection enforcer for banks and fintechs.",
+    "sources": [
+      {
+        "label": "ndpc.gov.ng",
+        "url": "https://ndpc.gov.ng/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ng-cbn",
+    "country": "NG",
+    "kind": "regulator",
+    "title": "Central Bank of Nigeria (CBN)",
+    "topics": [
+      "financial_regulation",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "active",
+    "issuer": "Central bank",
+    "summary": "Licenses and supervises banks, payment service banks and payment service providers.",
+    "financeRelevance": "Issuer of the cybersecurity framework and automated AML standards.",
+    "sources": [
+      {
+        "label": "cbn.gov.ng",
+        "url": "https://www.cbn.gov.ng/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "ng-nitda",
+    "country": "NG",
+    "kind": "regulator",
+    "title": "National Information Technology Development Agency (NITDA)",
+    "topics": [
+      "ai"
+    ],
+    "status": "active",
+    "issuer": "Federal agency",
+    "summary": "Federal IT regulator. Hosts the National Centre for AI and Robotics (NCAIR), which led the national AI strategy.",
+    "financeRelevance": "Would become the main AI regulator if the digital economy bill is signed.",
+    "sources": [
+      {
+        "label": "nitda.gov.ng",
+        "url": "https://nitda.gov.ng/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-popia",
+    "country": "ZA",
+    "kind": "law",
+    "title": "Protection of Personal Information Act 4 of 2013 (POPIA)",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "in_force",
+    "date": "2021-07-01",
+    "dateLabel": "Fully in force",
+    "issuer": "Parliament of South Africa",
+    "regulator": "za-information-regulator",
+    "summary": "South Africa's general data protection law, enforced by the Information Regulator.",
+    "financeRelevance": "Section 71 limits decisions based solely on automated processing, including creditworthiness, unless conditions are met.",
+    "sources": [
+      {
+        "label": "Act text (gov.za)",
+        "url": "https://www.gov.za/sites/default/files/gcis_document/201409/3706726-11act4of2013protectionofpersonalinforcorrect.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-draft-national-ai-policy",
+    "country": "ZA",
+    "kind": "strategy",
+    "title": "Draft National Artificial Intelligence Policy",
+    "topics": [
+      "ai"
+    ],
+    "status": "withdrawn",
+    "date": "2026-06-05",
+    "dateLabel": "Withdrawal approved",
+    "issuer": "Department of Communications and Digital Technologies",
+    "summary": "Published for public comment in 2026, then withdrawn after an internal review found fictitious sources in its reference list. Cabinet approved the withdrawal on 5 June 2026. A reworked draft has no published timeline.",
+    "financeRelevance": "South Africa has no national AI policy in force. Financial sector AI rules are coming from the FSCA and Prudential Authority instead.",
+    "sources": [
+      {
+        "label": "Gazetted draft (gov.za)",
+        "url": "https://www.gov.za/sites/default/files/gcis_document/202604/54477gen3880.pdf",
+        "kind": "primary"
+      },
+      {
+        "label": "SAnews, Cabinet approves withdrawal",
+        "url": "https://www.sanews.gov.za/south-africa/cabinet-approves-withdrawal-ai-policy",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-joint-standard-2-2024",
+    "country": "ZA",
+    "kind": "regulation",
+    "title": "Joint Standard 2 of 2024: Cybersecurity and Cyber Resilience Requirements",
+    "topics": [
+      "cybersecurity",
+      "financial_regulation"
+    ],
+    "status": "in_force",
+    "date": "2025-06-01",
+    "dateLabel": "Commenced",
+    "issuer": "Prudential Authority and Financial Sector Conduct Authority",
+    "regulator": "za-prudential-authority",
+    "summary": "Binding cybersecurity and cyber resilience requirements for banks, insurers, market infrastructures and other financial institutions.",
+    "financeRelevance": "Sets governance, testing and incident reporting duties that apply to the systems AI models run on.",
+    "sources": [
+      {
+        "label": "Joint Communication 2 of 2024 (SARB)",
+        "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/covid-19-response/2024/joint-comms-2-of-2024/Joint%20Communication%202%20of%202024%20-%20Publication%20of%20the%20Joint%20Standard%20-%20Cybersecurity%20and%20cyber%20resilience.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-ai-financial-sector-report-2025",
+    "country": "ZA",
+    "kind": "report",
+    "title": "Artificial Intelligence in the South African Financial Sector",
+    "topics": [
+      "ai",
+      "financial_regulation"
+    ],
+    "status": "published",
+    "date": "2025-11-24",
+    "dateLabel": "Published",
+    "issuer": "Financial Sector Conduct Authority and Prudential Authority",
+    "regulator": "za-fsca",
+    "summary": "First joint study of AI adoption, including machine learning and generative AI, across South African financial institutions.",
+    "financeRelevance": "Evidence base for the 2026 discussion paper on AI governance in the sector.",
+    "sources": [
+      {
+        "label": "Report (SARB)",
+        "url": "https://www.resbank.co.za/content/dam/sarb/publications/media-releases/2025/sarbfsca-ai-report/Artificial%20Intelligence%20in%20the%20South%20African%20Financial%20Sector%20Final.pdf",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-ai-discussion-paper-2026",
+    "country": "ZA",
+    "kind": "guidance",
+    "title": "Governance and regulatory considerations for AI in the South African financial sector (discussion paper)",
+    "topics": [
+      "ai",
+      "financial_regulation"
+    ],
+    "status": "consultation",
+    "date": "2026-12-01",
+    "dateLabel": "Published",
+    "issuer": "FSCA, Prudential Authority and South African Reserve Bank",
+    "regulator": "za-fsca",
+    "summary": "Discussion paper raising eleven considerations, including a possible high, medium and low risk tiering, proportionate governance, model risk management for LLMs and agentic AI, and concentration risk from few AI providers. Comments due 26 February 2027.",
+    "financeRelevance": "The most direct signal of future AI rules for South African financial institutions.",
+    "sources": [
+      {
+        "label": "Discussion paper (SARB)",
+        "url": "https://www.resbank.co.za/content/dam/sarb/publications/prudential-authority/pa-public-awareness/financial-sector-awareness/2026/discussion-paper-ai-sa-finance.pdf",
+        "kind": "primary"
+      },
+      {
+        "label": "Media release (SARB)",
+        "url": "https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-cybercrimes-act-2020",
+    "country": "ZA",
+    "kind": "law",
+    "title": "Cybercrimes Act 19 of 2020",
+    "topics": [
+      "cybersecurity",
+      "financial_regulation"
+    ],
+    "status": "in_force",
+    "date": "2021-06-01",
+    "dateLabel": "Assented",
+    "issuer": "Parliament of South Africa",
+    "summary": "Creates cybercrime offences and sets investigation powers. Section 54 adds a duty on financial institutions and electronic communications providers to report certain cyber offences to SAPS.",
+    "financeRelevance": "The section 54 reporting duty targets financial institutions directly.",
+    "sources": [
+      {
+        "label": "Act (gov.za)",
+        "url": "https://www.gov.za/documents/cybercrimes-act-19-2020-1-jun-2021-0000",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16",
+    "note": "Commenced in stages, and section 54 has not been confirmed as in force. Check commencement before relying on it."
+  },
+  {
+    "id": "za-information-regulator",
+    "country": "ZA",
+    "kind": "regulator",
+    "title": "Information Regulator",
+    "topics": [
+      "data_protection"
+    ],
+    "status": "active",
+    "issuer": "Established under POPIA",
+    "summary": "Enforces POPIA and the Promotion of Access to Information Act.",
+    "financeRelevance": "Can investigate complaints, issue enforcement notices and impose fines on financial institutions that breach POPIA.",
+    "sources": [
+      {
+        "label": "inforegulator.org.za",
+        "url": "https://inforegulator.org.za/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-prudential-authority",
+    "country": "ZA",
+    "kind": "regulator",
+    "title": "Prudential Authority (South African Reserve Bank)",
+    "topics": [
+      "financial_regulation",
+      "cybersecurity",
+      "ai"
+    ],
+    "status": "active",
+    "issuer": "Established under the Financial Sector Regulation Act",
+    "summary": "Prudential supervisor of banks, insurers and market infrastructures, housed in the SARB.",
+    "financeRelevance": "Co-issuer of the cyber joint standard and the AI discussion paper.",
+    "sources": [
+      {
+        "label": "resbank.co.za",
+        "url": "https://www.resbank.co.za/en/home/what-we-do/Prudentialregulation",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  },
+  {
+    "id": "za-fsca",
+    "country": "ZA",
+    "kind": "regulator",
+    "title": "Financial Sector Conduct Authority (FSCA)",
+    "topics": [
+      "financial_regulation",
+      "ai"
+    ],
+    "status": "active",
+    "issuer": "Established under the Financial Sector Regulation Act",
+    "summary": "Market conduct regulator for financial institutions.",
+    "financeRelevance": "Co-issuer of the AI report and discussion paper. Leads on fair treatment of customers where AI drives decisions.",
+    "sources": [
+      {
+        "label": "fsca.co.za",
+        "url": "https://www.fsca.co.za/",
+        "kind": "primary"
+      }
+    ],
+    "lastVerified": "2026-12-16"
+  }
+]
