@@ -1,8 +1,9 @@
 import bundled from '../data/entries.json';
 import type { Entry } from './types';
 
-const url = import.meta.env.VITE_SUPABASE_URL as string | undefined;
-const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
+// Accept the project URL with or without a trailing /rest/v1/ copied from the dashboard.
+const url = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim().replace(/\/+$/, '').replace(/\/rest\/v1$/, '');
+const key = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined)?.trim();
 
 /**
  * data/entries.json is the source of truth and ships in the bundle, so the
