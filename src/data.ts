@@ -14,7 +14,8 @@ export async function loadEntries(): Promise<{ entries: Entry[]; origin: 'bundle
   if (url && key) {
     try {
       const res = await fetch(`${url}/rest/v1/governance_entries?select=*`, {
-        headers: { apikey: key, Authorization: `Bearer ${key}` },
+        // New sb_publishable_ keys go in apikey only; legacy anon JWTs also need Authorization.
+        headers: key.startsWith('eyJ') ? { apikey: key, Authorization: `Bearer ${key}` } : { apikey: key },
       });
       if (res.ok) {
         const rows = (await res.json()) as Array<Record<string, unknown>>;
