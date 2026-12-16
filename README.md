@@ -54,7 +54,7 @@ Built under the base path `/ai-governance/` and served on
 research.frederickcoleman.com through a rewrite from the main site.
 
 Supabase is optional. Without `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`
-the site uses the bundled JSON. With them, it reads the `entries` table, which
+the site uses the bundled JSON. With them, it reads the `governance_entries` table, which
 is read-only for the public (`supabase/schema.sql`), and falls back to the
 bundled copy on any error.
 

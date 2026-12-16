@@ -13,7 +13,7 @@ const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 export async function loadEntries(): Promise<{ entries: Entry[]; origin: 'bundled' | 'supabase' }> {
   if (url && key) {
     try {
-      const res = await fetch(`${url}/rest/v1/entries?select=*`, {
+      const res = await fetch(`${url}/rest/v1/governance_entries?select=*`, {
         headers: { apikey: key, Authorization: `Bearer ${key}` },
       });
       if (res.ok) {

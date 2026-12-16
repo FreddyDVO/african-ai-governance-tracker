@@ -1,8 +1,10 @@
 -- African AI Governance Tracker: public, read-only data.
+-- Shares a Supabase project with the Fellowship Filter, so every object here
+-- is prefixed governance_ and touches nothing else.
 -- Run once in the Supabase SQL editor of the tracker's own project
--- (never the Praxium project). Safe to re-run.
+-- (the shared public-tools project, never Praxium). Safe to re-run.
 
-create table if not exists public.entries (
+create table if not exists public.governance_entries (
   id                text primary key check (id ~ '^[a-z]{2}-[a-z0-9-]+$'),
   country           text not null check (country in ('GH','KE','NG','ZA')),
   kind              text not null check (kind in ('law','bill','regulation','guidance','strategy','report','regulator')),
@@ -12,7 +14,7 @@ create table if not exists public.entries (
   date_text         text check (date_text ~ '^\d{4}(-\d{2}(-\d{2})?)?$'),
   date_label        text,
   issuer            text not null,
-  regulator_id      text references public.entries(id) deferrable initially deferred,
+  regulator_id      text references public.governance_entries(id) deferrable initially deferred,
   summary           text not null,
   finance_relevance text not null,
   sources           jsonb not null check (jsonb_typeof(sources) = 'array' and jsonb_array_length(sources) > 0),
@@ -21,14 +23,14 @@ create table if not exists public.entries (
   updated_at        timestamptz not null default now()
 );
 
-alter table public.entries enable row level security;
-alter table public.entries force row level security;
+alter table public.governance_entries enable row level security;
+alter table public.governance_entries force row level security;
 
 -- Anyone may read. Nobody may write through the API: there are no
 -- insert/update/delete policies, and the grants below remove the rights.
 -- Edits go through data/entries.json -> npm run seed -> SQL editor.
-drop policy if exists "public read" on public.entries;
-create policy "public read" on public.entries for select to anon, authenticated using (true);
+drop policy if exists "governance public read" on public.governance_entries;
+create policy "governance public read" on public.governance_entries for select to anon, authenticated using (true);
 
-revoke all on public.entries from anon, authenticated;
-grant select on public.entries to anon, authenticated;
+revoke all on public.governance_entries from anon, authenticated;
+grant select on public.governance_entries to anon, authenticated;
