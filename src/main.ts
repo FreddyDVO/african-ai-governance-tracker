@@ -331,7 +331,7 @@ function render(origin: string) {
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 
-app.append(h('p', { class: 'loading' }, 'Loading entries...'));
+app.replaceChildren(h('p', { class: 'loading' }, 'Loading entries...'));
 loadEntries().then(({ entries, origin }) => {
   all = entries;
   for (const e of entries) byId.set(e.id, e);

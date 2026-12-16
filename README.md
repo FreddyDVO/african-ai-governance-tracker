@@ -6,7 +6,7 @@ personal data in **Ghana, Kenya, Nigeria and South Africa**.
 
 Every entry has a source link, a status, and a "last verified" date.
 
-Live (unlisted preview): https://research.frederickcoleman.com/ai-governance/
+Live: https://research.frederickcoleman.com/ai-governance/
 
 ## Scope
 

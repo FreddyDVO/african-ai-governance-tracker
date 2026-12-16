@@ -3,18 +3,38 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "redirects": [
-    { "source": "/", "destination": "/ai-governance/", "permanent": false },
-    { "source": "/aigovernance", "destination": "/ai-governance/", "permanent": true },
-    { "source": "/ai-governance", "destination": "/ai-governance/", "permanent": true }
+    {
+      "source": "/",
+      "destination": "/ai-governance/",
+      "permanent": false
+    },
+    {
+      "source": "/aigovernance",
+      "destination": "/ai-governance/",
+      "permanent": true
+    },
+    {
+      "source": "/ai-governance",
+      "destination": "/ai-governance/",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://*.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'none'" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://*.supabase.co; frame-ancestors 'none'; base-uri 'self'; form-action 'none'"
+        }
       ]
     }
   ]
