@@ -44,6 +44,35 @@ Out of scope, on purpose:
 4. If Supabase is in use: `npm run seed`, then paste `supabase/seed.sql` into the
    Supabase SQL editor.
 
+## Admin page: editing and removing entries
+
+Open [/ai-governance/#admin](https://research.frederickcoleman.com/ai-governance/#admin),
+sign in, and use the buttons next to each entry:
+
+- **Edit** changes everything except `id` and `country`. The form applies the
+  same rules as `npm run validate`.
+- **Remove** takes the entry off the public list and moves it to Removed, where
+  **Restore** puts it back.
+
+Both survive a re-run of `supabase/seed.sql`: removed entries stay removed, and
+entries edited here are skipped. To let the file win again for one entry, set
+its `edited_at` to null in the Supabase Table Editor first.
+
+The admin page changes the database only. The bundled copy, which crawlers read
+and visitors see if Supabase is down, still has the old text. To bring it up to
+date, press **Download entries.json** on the admin page and commit the file as
+`data/entries.json`.
+
+Sign in with your Fellowship Finder admin email and password. Both sites share
+one Supabase project and one admin list (`public.fellowship_admins`), so an
+admin added or removed there is added or removed here too.
+
+One-time setup: run `supabase/admin.sql` in the Supabase SQL editor, before
+using a newer `supabase/seed.sql`. The Fellowship Finder's admin setup must be
+done first.
+
+## Checking links
+
 `npm run check-links` lists sources that no longer answer. Government sites
 often block bots, so treat a failure as "check by hand".
 
@@ -56,7 +85,8 @@ research.frederickcoleman.com through a rewrite from the main site.
 Supabase is optional. Without `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`
 the site uses the bundled JSON. With them, it reads the `governance_entries` table, which
 is read-only for the public (`supabase/schema.sql`), and falls back to the
-bundled copy on any error.
+bundled copy on any error. A listed admin can edit, remove and restore entries
+(`supabase/admin.sql`).
 
 ```
 npm install

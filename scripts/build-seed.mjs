@@ -1,5 +1,5 @@
-// Writes supabase/seed.sql from data/entries.json, so the database is always
-// a copy of the reviewed file in git. Paste the output into the SQL editor.
+// Writes supabase/seed.sql from data/entries.json. Entries edited or removed on
+// the admin page keep that state when the seed runs again. Paste the output into the SQL editor.
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const entries = JSON.parse(readFileSync(new URL('../data/entries.json', import.meta.url), 'utf8'));
@@ -27,7 +27,9 @@ on conflict (id) do update set
   status = excluded.status, date_text = excluded.date_text, date_label = excluded.date_label,
   issuer = excluded.issuer, regulator_id = excluded.regulator_id, summary = excluded.summary,
   finance_relevance = excluded.finance_relevance, sources = excluded.sources,
-  last_verified = excluded.last_verified, note = excluded.note, updated_at = now();
+  last_verified = excluded.last_verified, note = excluded.note, updated_at = now()
+-- Keep edits made on the admin page.
+where governance_entries.edited_at is null;
 commit;
 `;
 writeFileSync(new URL('../supabase/seed.sql', import.meta.url), sql);

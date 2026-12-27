@@ -20,17 +20,26 @@ create table if not exists public.governance_entries (
   sources           jsonb not null check (jsonb_typeof(sources) = 'array' and jsonb_array_length(sources) > 0),
   last_verified     date not null,
   note              text,
+  published         boolean not null default true,
+  -- Set when an entry is edited on the admin page. seed.sql skips those rows.
+  edited_at         timestamptz,
   updated_at        timestamptz not null default now()
 );
+
+-- For databases created before these columns existed.
+alter table public.governance_entries add column if not exists published boolean not null default true;
+alter table public.governance_entries add column if not exists edited_at timestamptz;
 
 alter table public.governance_entries enable row level security;
 alter table public.governance_entries force row level security;
 
--- Anyone may read. Nobody may write through the API: there are no
--- insert/update/delete policies, and the grants below remove the rights.
+-- Anyone may read published entries. Nobody may write through the API: there
+-- are no insert/update/delete policies, and the grants below remove the
+-- rights. admin.sql then lets a listed admin edit, remove and restore entries, so
+-- run admin.sql again if you ever re-run this file.
 -- Edits go through data/entries.json -> npm run seed -> SQL editor.
 drop policy if exists "governance public read" on public.governance_entries;
-create policy "governance public read" on public.governance_entries for select to anon, authenticated using (true);
+create policy "governance public read" on public.governance_entries for select to anon, authenticated using (published);
 
 revoke all on public.governance_entries from anon, authenticated;
 grant select on public.governance_entries to anon, authenticated;

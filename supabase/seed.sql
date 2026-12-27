@@ -50,5 +50,7 @@ on conflict (id) do update set
   status = excluded.status, date_text = excluded.date_text, date_label = excluded.date_label,
   issuer = excluded.issuer, regulator_id = excluded.regulator_id, summary = excluded.summary,
   finance_relevance = excluded.finance_relevance, sources = excluded.sources,
-  last_verified = excluded.last_verified, note = excluded.note, updated_at = now();
+  last_verified = excluded.last_verified, note = excluded.note, updated_at = now()
+-- Keep edits made on the admin page.
+where governance_entries.edited_at is null;
 commit;
