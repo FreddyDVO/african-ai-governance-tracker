@@ -63,17 +63,13 @@ and visitors see if Supabase is down, still has the old text. To bring it up to
 date, press **Download entries.json** on the admin page and commit the file as
 `data/entries.json`.
 
-One-time setup, in the Supabase SQL editor (run it before using a newer
-`supabase/seed.sql`):
+Sign in with your Fellowship Finder admin email and password. Both sites share
+one Supabase project and one admin list (`public.fellowship_admins`), so an
+admin added or removed there is added or removed here too.
 
-1. Run `supabase/admin.sql`.
-2. Run this with the email you use for the Fellowship Finder admin page (both
-   sites share one Supabase project, so it is the same account):
-
-   ```sql
-   insert into public.governance_admins (user_id)
-     select id from auth.users where email = 'YOUR-EMAIL' on conflict do nothing;
-   ```
+One-time setup: run `supabase/admin.sql` in the Supabase SQL editor, before
+using a newer `supabase/seed.sql`. The Fellowship Finder's admin setup must be
+done first.
 
 ## Checking links
 

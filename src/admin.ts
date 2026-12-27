@@ -1,6 +1,6 @@
 // Admin-only calls: sign in with Supabase Auth, read every entry (removed or
 // not), and edit, remove or restore one. The database decides who is an admin
-// (public.governance_admins); this file only carries the signed-in token.
+// (public.fellowship_admins, shared with the Fellowship Finder); this file only carries the signed-in token.
 import { fromRow, key, url } from './data';
 import type { Entry } from './types';
 
@@ -46,7 +46,7 @@ export async function signIn(email: string, password: string): Promise<Session> 
   if (!ok.ok) throw new Error(`Couldn't check admin access: ${await errorText(ok)}. Did you run supabase/admin.sql?`);
   if ((await ok.json()) !== true) {
     await signOut(session);
-    throw new Error('This account is signed in but is not an admin of the tracker.');
+    throw new Error('This account is signed in but is not an admin.');
   }
   return session;
 }

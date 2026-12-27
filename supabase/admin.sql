@@ -1,31 +1,34 @@
 -- African AI Governance Tracker: admin page (edit, remove and restore entries).
 -- Run once in the SQL editor of the shared public-tools Supabase project
--- ("fellowship-filter", never Praxium), AFTER schema.sql. Safe to re-run.
+-- ("fellowship-filter", never Praxium), AFTER schema.sql and after the
+-- Fellowship Finder's supabase/admin.sql. Safe to re-run.
 --
--- Visitors stay read-only and see published entries only. Accounts listed in
--- governance_admins can also read removed entries and update entries.
+-- Visitors stay read-only and see published entries only. The admins are the
+-- Fellowship Finder's: anyone in public.fellowship_admins signs in here with
+-- the same email and password. Add or remove an admin there and it applies to
+-- both sites. Admins can also read removed entries and update entries.
 -- Nobody can change id or country, insert, or delete through the API.
 
 begin;
 
+do $$ begin
+  if to_regclass('public.fellowship_admins') is null then
+    raise exception 'Run supabase/admin.sql from the fellowship-filter repo first: it creates the shared admin list.';
+  end if;
+end $$;
+
 alter table public.governance_entries add column if not exists published boolean not null default true;
 alter table public.governance_entries add column if not exists edited_at timestamptz;
 
-create table if not exists public.governance_admins (
-  user_id    uuid primary key references auth.users (id) on delete cascade,
-  added_at   timestamptz not null default now()
-);
-alter table public.governance_admins enable row level security;
-alter table public.governance_admins force row level security;
--- No policies and no grants: the API can't read or change this table.
-revoke all on public.governance_admins from anon, authenticated;
-
 create or replace function public.governance_is_admin() returns boolean
 language sql stable security definer set search_path = '' as $$
-  select exists (select 1 from public.governance_admins a where a.user_id = auth.uid());
+  select exists (select 1 from public.fellowship_admins a where a.user_id = auth.uid());
 $$;
 revoke all on function public.governance_is_admin() from public, anon;
 grant execute on function public.governance_is_admin() to authenticated;
+
+-- An early draft of this file had its own admin list. Nothing uses it now.
+drop table if exists public.governance_admins;
 
 drop policy if exists "governance public read" on public.governance_entries;
 create policy "governance public read" on public.governance_entries
@@ -50,9 +53,3 @@ grant update (
 ) on public.governance_entries to authenticated;
 
 commit;
-
--- Make yourself the admin. Use the email you sign in to the Fellowship Finder
--- admin page with (same Supabase project, same account), or create a user in
--- Authentication > Users > Add user (auto confirm) first.
--- insert into public.governance_admins (user_id)
---   select id from auth.users where email = 'YOUR-EMAIL' on conflict do nothing;
