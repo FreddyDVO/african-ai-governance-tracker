@@ -2,8 +2,8 @@ import bundled from '../data/entries.json';
 import type { Entry } from './types';
 
 // Accept the project URL with or without a trailing /rest/v1/ copied from the dashboard.
-const url = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim().replace(/\/+$/, '').replace(/\/rest\/v1$/, '');
-const key = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined)?.trim();
+export const url = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.trim().replace(/\/+$/, '').replace(/\/rest\/v1$/, '');
+export const key = (import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined)?.trim();
 
 /**
  * data/entries.json is the source of truth and ships in the bundle, so the
@@ -29,7 +29,7 @@ export async function loadEntries(): Promise<{ entries: Entry[]; origin: 'bundle
   return { entries: bundled as Entry[], origin: 'bundled' };
 }
 
-function fromRow(r: Record<string, unknown>): Entry {
+export function fromRow(r: Record<string, unknown>): Entry {
   return {
     id: r.id as string,
     country: r.country as Entry['country'],
@@ -43,7 +43,8 @@ function fromRow(r: Record<string, unknown>): Entry {
     regulator: (r.regulator_id as string | null) ?? undefined,
     summary: r.summary as string,
     financeRelevance: r.finance_relevance as string,
-    sources: r.sources as Entry['sources'],
+    // jsonb reorders keys; keep the file's order so exports diff cleanly.
+    sources: (r.sources as Entry['sources']).map(({ label, url, kind }) => ({ label, url, kind })),
     lastVerified: r.last_verified as string,
     note: (r.note as string | null) ?? undefined,
   };

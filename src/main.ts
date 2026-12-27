@@ -1,23 +1,9 @@
 import './style.css';
+import { renderAdmin } from './admin-page';
 import { loadEntries } from './data';
+import { download, h } from './dom';
 import { COUNTRIES, KINDS, STATUSES, TOPICS } from './types';
 import type { CountryCode, Entry, Kind, Status, Topic } from './types';
-
-type Child = Node | string | null | undefined | false;
-
-function h<K extends keyof HTMLElementTagNameMap>(
-  tag: K,
-  attrs: Record<string, string | boolean | undefined> = {},
-  ...children: Child[]
-): HTMLElementTagNameMap[K] {
-  const el = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) {
-    if (v === undefined || v === false) continue;
-    el.setAttribute(k, v === true ? '' : v);
-  }
-  for (const c of children) if (c) el.append(c);
-  return el;
-}
 
 interface Filters {
   q: string;
@@ -186,13 +172,6 @@ function toCsv(list: Entry[]): string {
   return [cols.join(','), ...rows].join('\n') + '\n';
 }
 
-function download(name: string, body: string, type: string) {
-  const a = h('a', { href: URL.createObjectURL(new Blob([body], { type })), download: name });
-  document.body.append(a);
-  a.click();
-  a.remove();
-}
-
 function render(origin: string) {
   const f = readFilters();
   const results = h('section', { class: 'results', 'aria-live': 'polite' });
@@ -323,16 +302,33 @@ function render(origin: string) {
         'Not legal advice. This is an independent academic project and does not represent the views of any employer or institution.',
       ),
     ),
-    h('footer', { class: 'foot' }, `(c) ${new Date().getFullYear()} Frederick R. Coleman | Data source: ${origin}`),
+    h('footer', { class: 'foot' }, `(c) ${new Date().getFullYear()} Frederick R. Coleman | Data source: ${origin} | `, h('a', { href: '#admin' }, 'Admin sign in')),
   );
 
   update();
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 
-app.replaceChildren(h('p', { class: 'loading' }, 'Loading entries...'));
-loadEntries().then(({ entries, origin }) => {
-  all = entries;
-  for (const e of entries) byId.set(e.id, e);
-  render(origin === 'supabase' ? 'live database' : 'bundled snapshot');
+// #admin opens the admin page; any other hash is an entry anchor on the public page.
+const isAdmin = () => location.hash === '#admin';
+
+function showPublic() {
+  app.replaceChildren(h('p', { class: 'loading' }, 'Loading entries...'));
+  loadEntries().then(({ entries, origin }) => {
+    if (isAdmin()) return;
+    all = entries;
+    byId.clear();
+    for (const e of entries) byId.set(e.id, e);
+    render(origin === 'supabase' ? 'live database' : 'bundled snapshot');
+  });
+}
+
+let onAdmin = isAdmin();
+const show = () => (onAdmin ? renderAdmin(app) : showPublic());
+window.addEventListener('hashchange', () => {
+  if (isAdmin() === onAdmin) return;
+  onAdmin = !onAdmin;
+  window.scrollTo(0, 0);
+  show();
 });
+show();
