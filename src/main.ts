@@ -1,5 +1,6 @@
 import './style.css';
 import { renderAdmin } from './admin-page';
+import { startStats } from './analytics';
 import { loadEntries } from './data';
 import { download, h } from './dom';
 import { COUNTRIES, KINDS, STATUSES, TOPICS } from './types';
@@ -332,3 +333,4 @@ window.addEventListener('hashchange', () => {
   show();
 });
 show();
+startStats();

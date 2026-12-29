@@ -79,6 +79,10 @@ often block bots, so treat a failure as "check by hand".
 ## Stack
 
 Vite and TypeScript, no runtime dependencies, no third-party scripts or fonts.
+Page visits are counted with Vercel Web Analytics, served from the site's own
+domain: no cookies, and only the page path is sent, never searches or filters.
+The numbers are in the **Praxium** Vercel project (Analytics tab, page
+`/ai-governance`), because that project serves the domain. See `src/analytics.ts`.
 Built under the base path `/ai-governance/` and served on
 research.frederickcoleman.com through a rewrite from the main site.
 
