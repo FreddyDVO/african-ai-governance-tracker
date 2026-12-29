@@ -20,14 +20,15 @@ function crawlerSnapshot(): Plugin {
         description:
           'Laws, bills, regulations, supervisory guidance, strategies and regulators that shape how financial institutions use AI and personal data in Ghana, Kenya, Nigeria and South Africa. Each entry has a source link, status and last verified date.',
         url: SITE,
+        image: `${SITE}og-image.png`,
         creator: { '@type': 'Person', name: 'Frederick R. Coleman', url: 'https://research.frederickcoleman.com/' },
         license: 'https://creativecommons.org/licenses/by/4.0/',
         isAccessibleForFree: true,
         dateModified: modified,
         spatialCoverage: Object.values(COUNTRY).map((name) => ({ '@type': 'Place', name })),
-        keywords: ['artificial intelligence', 'data protection', 'financial regulation', 'Africa'],
+        keywords: ['AI governance', 'artificial intelligence regulation', 'data protection law', 'cybersecurity law', 'financial regulation', 'Africa', ...Object.values(COUNTRY)],
         distribution: [
-          { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: 'https://github.com/FreddyDVO/african-ai-governance-tracker/blob/main/data/entries.json' },
+          { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: 'https://raw.githubusercontent.com/FreddyDVO/african-ai-governance-tracker/main/data/entries.json' },
         ],
       };
       const list = entries
@@ -37,7 +38,7 @@ function crawlerSnapshot(): Plugin {
         .replace('</head>', `    <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n  </head>`)
         .replace(
           '<div id="app"></div>',
-          `<div id="app"><h1>African AI Governance Tracker</h1><p>Data last verified ${modified}.</p><ul>${list}</ul></div>`,
+          `<div id="app"><h1>African AI Governance Tracker</h1><p>${esc(ld.description)}</p><p>Data last verified ${modified}.</p><ul>${list}</ul></div>`,
         );
     },
   };
